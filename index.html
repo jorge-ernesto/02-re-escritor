@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <!-- defer asegura que el script se ejecute después de que el DOM esté completamente cargado,
+    seria equivalente a poner el script al final del body,
+    o utilizar el tipico evento DOMContentLoaded -->
+    <script src="main.js" defer></script>
+    <title>Re-Escriptor con IA local y privada</title>
+</head>
+
+<body>
+
+    <section class="container">
+
+        <h1>📝 Re-Escritor de textos con IA</h1>
+
+        <label for="idea">¿Que quieres re-escribir?</label>
+        <textarea id="text" placeholder="Pon tu texto aqui"></textarea>
+
+        <div class="selectors">
+            <div class="selector__item">
+                <label for="tone">Tono del texto</label>
+                <select id="tone">
+                    <option value="as-is">Como esta</option>
+                    <option value="more-formal">Más formal</option>
+                    <option value="more-casual">Más casual</option>
+                </select>
+            </div>
+
+            <div class="selector__item">
+                <label for="length">Longitud del texto</label>
+                <select id="length">
+                    <option value="as-is">Como está</option>
+                    <option value="shorter">Más corto</option>
+                    <option value="longer">Más largo</option>
+                </select>
+            </div>
+
+            <div class="selector__item">
+                <button id="generate">✏️ Re-escribir texto</button>
+            </div>
+        </div>
+
+        <div id="output">Aquí saldrá el texto generado con ia local....</div>
+
+    </section>
+
+</body>
+
+</html>
